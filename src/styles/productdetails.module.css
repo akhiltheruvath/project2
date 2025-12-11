@@ -1,0 +1,92 @@
+
+.container {
+  display: flex;
+  gap: 40px;
+  margin: 40px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.imageBox {
+  width: 400px;
+}
+.productImage {
+  width: 100%;
+  height: 400px;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+  background: #fff;
+}
+
+.infoBox {
+  width: 500px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111;
+}
+
+.description {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0072ff;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  background: #e3e3e3;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+.buyBtn {
+  background: linear-gradient(90deg, #005bea, #00c6fb);
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 91, 234, 0.2);
+}
+.buyBtn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 91, 234, 0.3);
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    margin: 20px;
+    flex-direction: column;
+  }
+  .imageBox,
+  .infoBox {
+    width: 100%;
+  }
+  .productImage {
+    height: 300px;
+  }
+}
