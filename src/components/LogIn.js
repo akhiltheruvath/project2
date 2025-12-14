@@ -19,11 +19,12 @@ function LogInPage(){
       localStorage.setItem("authtoken",data.accessToken);navigate("/")  }
 
     return(
-        <div className={styles.body}>
-        <div style={{  height:"700px",}} class="container">
+        
+        <div >
+        <div className="container">
         <div class="row">
 
-       <div style={{height:"500px",backgroundColor:"#2b3b9b",display:"flex",justifyContent:"center",alignItems:"center", marginTop:"100px"}} class="col">
+       <div className="col-12 col-lg-6">
                         
           <div className={styles.textarea}>Login Page
 
@@ -31,7 +32,7 @@ function LogInPage(){
         </div>
   </div>
 
-         <div style={{display:"flex",flexDirection:"column", marginTop:"100px", backgroundColor:"white"}} class="col">
+         <div className="col-12 col-lg-6">
 
                     <h1>welcome back</h1>
 

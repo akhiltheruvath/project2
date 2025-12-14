@@ -7,7 +7,7 @@ function Header() {
 
       <div className={styles.container}>
 
-        <Link className={styles.brand} to="/home">ShopZone</Link>
+        <Link className={styles.brand} to="/">ShopZone</Link>
 
         <div className={styles.menu}>
           <Link className={styles.link} to="/">Home</Link>

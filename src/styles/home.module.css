@@ -1,25 +1,33 @@
-.purchasebtn {
-  background: linear-gradient(135deg, #007aff, #0051d4);
+.product_img {
+  overflow: hidden;
+}
+
+.product_img img {
+  transition: transform 0.4s ease;
+}
+
+.product_img:hover img {
+  transform: scale(1.1);
+}
+.off_text{
+  color: green;
+  font-size: larger;
+  font-weight: bold;
+}
+.buyBtn {
+  width: 100%;
+  padding: 8px 0;
+  background-color: #000;
   color: #fff;
-  padding: 10px 22px;
   border: none;
-  border-radius: 8px;
-  font-size: 15px;
-  font-weight: 600;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
   cursor: pointer;
-  transition: all 0.25s ease;
-  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
-  text-transform: capitalize;
+  transition: all 0.3s ease;
 }
 
-
-.purchasebtn:hover {
-  background: linear-gradient(135deg, #005ce6, #003f9e);
-  transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(0, 122, 255, 0.4);
-}
-
-
-.purchasebtn:active {
-  transform: scale(0.97);
+.buyBtn:hover {
+  background-color: #333;
+  transform: translateY(-2px);
 }

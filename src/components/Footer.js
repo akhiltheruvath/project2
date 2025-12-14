@@ -7,7 +7,7 @@ function Footer() {
         <footer className={styles.footerMain}>
             <div className={styles.footerContainer}>
 
-                {/* 1. About/Brand Section */}
+              
                 <div className={styles.footerSection}>
                     <h3 className={styles.sectionTitle}>ShopZone</h3>
                     <p className={styles.sectionText}>
@@ -15,7 +15,7 @@ function Footer() {
                     </p>
                 </div>
 
-                {/* 2. Quick Links Section */}
+               
                 <div className={styles.footerSection}>
                     <h3 className={styles.sectionTitle}>Quick Links</h3>
                     <ul className={styles.linkList}>
@@ -26,7 +26,7 @@ function Footer() {
                     </ul>
                 </div>
 
-                {/* 3. Useful Links Section */}
+               
                 <div className={styles.footerSection}>
                     <h3 className={styles.sectionTitle}>Help & Support</h3>
                     <ul className={styles.linkList}>
@@ -37,7 +37,7 @@ function Footer() {
                     </ul>
                 </div>
 
-                {/* 4. Contact Section */}
+              
                 <div className={styles.footerSection}>
                     <h3 className={styles.sectionTitle}>Contact Us</h3>
                     <p className={styles.contactInfo}>
