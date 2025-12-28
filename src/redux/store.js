@@ -1,14 +1,10 @@
-import {configureStore} from "@reduxjs/toolkit"
+import { configureStore } from "@reduxjs/toolkit";
 
-import { productReducer } from "../redux/reduce"
+import { productReducer } from "../redux/reduce";
 
 const store = configureStore({
-    
-    reducer: {
-        productReducer: productReducer
-    }
-})
-export default store
-
-
-
+  reducer: {
+    productReducer: productReducer,
+  },
+});
+export default store;
